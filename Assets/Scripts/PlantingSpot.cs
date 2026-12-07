@@ -8,6 +8,8 @@ public class PlantingSpot : MonoBehaviour
     public GameObject marker;      
     public float growTime = 3f;
 
+    public AudioSource somCrescimento;
+
     bool playerNear, planted;
     Vector3 finalScale;
 
@@ -57,6 +59,11 @@ public class PlantingSpot : MonoBehaviour
     IEnumerator Grow()
     {
         tree.SetActive(true);
+
+        if (somCrescimento != null)
+        somCrescimento.Play();
+
+
         float t = 0f;
         while (t < growTime)
         {
