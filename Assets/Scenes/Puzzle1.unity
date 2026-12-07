@@ -49987,6 +49987,7 @@ GameObject:
   - component: {fileID: 1002259575}
   - component: {fileID: 1002259574}
   - component: {fileID: 1002259573}
+  - component: {fileID: 1002259576}
   m_Layer: 0
   m_Name: PlayerFollowCamera
   m_TagString: Untagged
@@ -50023,8 +50024,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBasicMultiChannelPerlin
   NoiseProfile: {fileID: 11400000, guid: 46965f9cbaf525742a6da4c2172a99cd, type: 2}
   PivotOffset: {x: 0, y: 0, z: 1}
-  AmplitudeGain: 0.5
-  FrequencyGain: 0.3
+  AmplitudeGain: 0
+  FrequencyGain: 1
   m_NoiseOffsets: {x: -451.37964, y: 684.7062, z: 648.0488}
 --- !u!114 &1002259574
 MonoBehaviour:
@@ -50095,6 +50096,27 @@ MonoBehaviour:
       BarrelClipping: 0.25
       Anamorphism: 0
   BlendHint: 0
+--- !u!114 &1002259576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002259571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ad55c49f5a0c5547a2a47455b1e44ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraPassos
+  noiseCinemachine: {fileID: 1002259573}
+  controller: {fileID: 412213072}
+  amplitudeParado: 0.2
+  frequenciaParado: 0.5
+  amplitudeAndando: 1.2
+  frequenciaAndando: 1.8
+  amplitudeCorrendo: 2.2
+  frequenciaCorrendo: 3
+  velocidadeTransicao: 6
 --- !u!1001 &1004675763
 PrefabInstance:
   m_ObjectHideFlags: 0
