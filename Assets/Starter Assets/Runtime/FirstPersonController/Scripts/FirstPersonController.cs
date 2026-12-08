@@ -60,6 +60,9 @@ namespace StarterAssets
 		private float _verticalVelocity;
 		private float _terminalVelocity = -53.0f;
 
+		[Header("Som dos Passos")]
+		public AudioSource audioPassos;
+
 		// timeout deltatime
 		private float _jumpTimeoutDelta;
 		private float _fallTimeoutDelta;
@@ -115,6 +118,7 @@ namespace StarterAssets
 			JumpAndGravity();
 			GroundedCheck();
 			Move();
+			ControlarSomPassos();
 		}
 
 		private void LateUpdate()
@@ -196,6 +200,28 @@ namespace StarterAssets
 
 			// move the player
 			_controller.Move(inputDirection.normalized * (_speed * Time.deltaTime) + new Vector3(0.0f, _verticalVelocity, 0.0f) * Time.deltaTime);
+		}
+
+		private void ControlarSomPassos()
+		{
+			Vector3 velocidadeHorizontal = new Vector3(
+       		 _controller.velocity.x,
+        	0f,
+        	_controller.velocity.z
+    		);
+
+    		bool estaAndando = velocidadeHorizontal.magnitude > 0.2f && Grounded;
+
+    		if (estaAndando)
+    		{
+        		if (!audioPassos.isPlaying)
+            		audioPassos.Play();
+    		}
+    		else
+    		{
+        		if (audioPassos.isPlaying)
+            		audioPassos.Stop();
+    		}
 		}
 
 		private void JumpAndGravity()
