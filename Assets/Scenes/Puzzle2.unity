@@ -2454,6 +2454,7 @@ MonoBehaviour:
   rotateSpeed: 60
   floatAmplitude: 0.25
   floatSpeed: 2
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!4 &41524183 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6336553138667486313, guid: e98613baeb7027340a4ab9ecd673ee0a, type: 3}
@@ -24905,6 +24906,7 @@ MonoBehaviour:
   rotateSpeed: 60
   floatAmplitude: 0.25
   floatSpeed: 2
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!135 &435483762
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -85480,6 +85482,7 @@ MonoBehaviour:
   rotateSpeed: 60
   floatAmplitude: 0.25
   floatSpeed: 2
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!4 &1476284090 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6336553138667486313, guid: e98613baeb7027340a4ab9ecd673ee0a, type: 3}

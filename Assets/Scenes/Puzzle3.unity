@@ -24019,6 +24019,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GolemColletable
   tempoAntesDeSumir: 2
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!1001 &465811004
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30790,6 +30791,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GolemColletable
   tempoAntesDeSumir: 2
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!4 &608637401 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b28e6446423706e4eb3f3355a81c03c0, type: 3}
@@ -75641,6 +75643,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GolemColletable
   tempoAntesDeSumir: 2
+  somColeta: {fileID: 0}
 --- !u!1001 &1502188649
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -87979,6 +87982,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GolemColletable
   tempoAntesDeSumir: 2
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!4 &1750128383 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b28e6446423706e4eb3f3355a81c03c0, type: 3}

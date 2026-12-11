@@ -1,8 +1,13 @@
+using Unity.Hierarchy.Editor;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class BirdColletable : MonoBehaviour
 {
     public string id;
+
+    [Header("Som Coleta")]
+    [SerializeField] private AudioClip somColeta;
 
     void OnTriggerEnter(Collider other)
     {
@@ -10,6 +15,12 @@ public class BirdColletable : MonoBehaviour
                         || other.GetComponentInParent<CharacterController>() != null;
 
         if (ehPlayer)
+
+        if (somColeta != null)
+            {
+                AudioSource.PlayClipAtPoint(somColeta, transform.position);
+            }
+
             GameManager.Instance.CapturarPassaro(this);
     }
 }

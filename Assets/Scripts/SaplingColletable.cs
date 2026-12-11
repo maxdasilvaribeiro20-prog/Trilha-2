@@ -6,6 +6,9 @@ public class SaplingColletable : MonoBehaviour
     [SerializeField] private float floatAmplitude = 0.25f;
     [SerializeField] private float floatSpeed = 2f;
 
+    [Header("Som da Coleta")]
+    [SerializeField] private AudioClip somColeta;
+
 
     Vector3 startPos;
     bool playerNear;
@@ -26,6 +29,12 @@ public class SaplingColletable : MonoBehaviour
         if (!other.CompareTag("Player")) return;
          GameManager.Instance.AddSeed();  
         GameManager.Instance.HidePrompt();
+
+         if (somColeta != null)
+        {
+            AudioSource.PlayClipAtPoint(somColeta, transform.position);
+        }
+
         Destroy(gameObject);
         
     }

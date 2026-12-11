@@ -14601,6 +14601,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BirdColletable
   id: amarelo
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!1001 &275897299
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -29968,6 +29969,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BirdColletable
   id: azul
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!1001 &580625189
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -47689,6 +47691,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BirdColletable
   id: vermelho
+  somColeta: {fileID: 8300000, guid: 7b235279877243c498bab374076e670d, type: 3}
 --- !u!1001 &947481848
 PrefabInstance:
   m_ObjectHideFlags: 0

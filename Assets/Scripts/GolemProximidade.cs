@@ -6,6 +6,10 @@ public class GolemProximo : MonoBehaviour
 {
     [SerializeField] private float tempoAntesDeSumir = 2f; // tempo para o aceno aparecer antes de o golem sumir
 
+    [Header("Som da Coleta")]
+    [SerializeField] private AudioClip somColeta;
+
+
     private Animator animator;
     private bool playerNear;
     private bool jaAcenou;
@@ -50,6 +54,12 @@ public class GolemProximo : MonoBehaviour
         coletado = true;
         playerNear = false;
         GameManager.Instance.HidePrompt();
+
+        if (somColeta != null)
+        {
+            AudioSource.PlayClipAtPoint(somColeta, transform.position);
+        }
+
         GameManager.Instance.AddGolem(this);
         StartCoroutine(SumirDepois());
     }
